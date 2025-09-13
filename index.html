@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&family=Space+Grotesk%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #eef2ff;
+        --primary-100: #e0e7ff;
+        --primary-200: #c7d2fe;
+        --primary-300: #a5b4fc;
+        --primary-400: #818cf8;
+        --primary-500: #6366f1;
+        --primary-600: #4f46e5;
+        --primary-700: #4338ca;
+        --primary-800: #3730a3;
+        --primary-900: #312e81;
+        --primary-950: #1e1b4b;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-950 text-gray-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#0d0d1a] dark justify-between group/design-root overflow-x-hidden" style='font-family: "Space Grotesk", "Noto Sans", sans-serif;'>
+<div>
+<header class="flex items-center justify-between p-4 md:p-6">
+<button class="text-white md:hidden">
+<span class="material-symbols-outlined text-3xl"> menu </span>
+</button>
+<h1 class="text-2xl font-bold text-white">
+<span class="text-primary-500">FREE</span>FLIX
+          </h1>
+<div class="hidden md:flex items-center gap-4">
+<a class="text-gray-300 hover:text-white" href="#">Home</a>
+<a class="text-gray-300 hover:text-white" href="category.html?type=movie">Movies</a>
+<a class="text-gray-300 hover:text-white" href="category.html?type=tv">Series</a>
+</div>
+<a href="search.html" class="text-white">
+<span class="material-symbols-outlined text-3xl"> search </span>
+</a>
+<div id="mobile-menu" class="fixed inset-0 bg-gray-950 bg-opacity-90 z-50 hidden md:hidden">
+<div class="flex justify-end p-4">
+<button id="close-menu-btn" class="text-white">
+<span class="material-symbols-outlined text-3xl"> close </span>
+</button>
+</div>
+<nav class="flex flex-col items-center gap-6 mt-8">
+<a class="text-2xl text-gray-300 hover:text-white" href="#">Home</a>
+<a class="text-2xl text-gray-300 hover:text-white" href="category.html?type=movie">Movies</a>
+<a class="text-2xl text-gray-300 hover:text-white" href="category.html?type=tv">Series</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="swiper-container hero-slider h-[30vh] rounded-lg overflow-hidden mx-4 md:mx-6">
+<div class="swiper-wrapper" id="hero-container">
+<!-- Slides will be injected here -->
+</div>
+</section>
+<section class="p-4 md:p-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Categories</h3>
+<a class="text-sm text-primary-400" href="#">See all</a>
+</div>
+<div id="categories-container" class="mt-4 flex gap-3 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</section>
+<section class="space-y-8 p-4 md:p-6">
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Trending</h3>
+<a class="text-sm text-primary-400" href="category.html?type=trending_movie">See all</a>
+</div>
+<div id="trending-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Most Popular</h3>
+<a class="text-sm text-primary-400" href="category.html?type=popular_movie">See all</a>
+</div>
+<div id="popular-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Upcoming</h3>
+<a class="text-sm text-primary-400" href="category.html?type=upcoming_movie">See all</a>
+</div>
+<div id="upcoming-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Top Rated</h3>
+<a class="text-sm text-primary-400" href="category.html?type=top_rated_movie">See all</a>
+</div>
+<div id="top-rated-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Trending Series</h3>
+<a class="text-sm text-primary-400" href="category.html?type=trending_tv">See all</a>
+</div>
+<div id="trending-series-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold text-white">Popular Series</h3>
+<a class="text-sm text-primary-400" href="category.html?type=popular_tv">See all</a>
+</div>
+<div id="popular-series-container" class="mt-4 flex gap-4 overflow-x-auto pb-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+</div>
+</div>
+</section>
+</main>
+</div>
+<footer class="fixed bottom-0 left-0 right-0 border-t border-gray-800 bg-[#0d0d1a]/80 pb-4 pt-2 backdrop-blur-md md:hidden z-10">
+<nav class="flex justify-around">
+<a class="flex flex-col items-center gap-1 text-primary-400" href="#">
+<span class="material-symbols-outlined"> home </span>
+<span class="text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 hover:text-primary-400" href="category.html?type=movie">
+<span class="material-symbols-outlined"> movie </span>
+<span class="text-xs">Movies</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 hover:text-primary-400" href="category.html?type=tv">
+<span class="material-symbols-outlined"> tv_gen </span>
+<span class="text-xs">Series</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 hover:text-primary-400" href="#">
+<span class="material-symbols-outlined"> person </span>
+<span class="text-xs">Profile</span>
+</a>
+</nav>
+</footer>
+</div>
+<script src="script.js"></script>
+</body></html>
